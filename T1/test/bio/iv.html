@@ -1475,7 +1475,7 @@
             const hashed = await sha256(pwd);
 
             if (hashed === V2_PASSWORD_HASH) {
-                window.location.href = "fs-index.html";
+                window.location.href = "fs.html";
             } else {
                 showToast("❌ 密碼錯誤，請重新輸入", "warning");
             }
